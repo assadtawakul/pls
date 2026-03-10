@@ -1,0 +1,1 @@
+UPDATE public.employees SET status = 'pending_biometric' WHERE first_name != 'Asad' AND status = 'active';

@@ -1,0 +1,1 @@
+ALTER TABLE public.pmo_pm_questions ADD COLUMN IF NOT EXISTS default_weight integer NOT NULL DEFAULT 0;

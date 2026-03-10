@@ -1,0 +1,1 @@
+UPDATE employees SET status = 'inactive' WHERE status = 'pending_biometric' AND biometric_registered = true;

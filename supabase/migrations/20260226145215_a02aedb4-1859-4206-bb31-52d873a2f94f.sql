@@ -1,0 +1,2 @@
+-- Update Assad Tawakul's status to pending_biometric so he appears in missing biometrics list
+UPDATE employees SET status = 'pending_biometric', biometric_registered = false WHERE id = 'fff2826d-f6f9-4000-933e-a2de0a973c3e';

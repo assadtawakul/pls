@@ -1,0 +1,203 @@
+/* LemonSqueezy/Wedges-inspired Design System */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* PLS Suite Design System 
+   Primary Brand: #329488 (Teal) - HSL: 172 49% 37%
+   Font: Inter
+   Style: Clean, soft borders, subtle gradients
+*/
+
+@layer base {
+  :root {
+    /* Brand Colors - Teal accent */
+    --brand-teal: 172 49% 37%;
+    --brand-teal-light: 172 49% 45%;
+    --brand-teal-dark: 172 49% 30%;
+    
+    /* Base - Pure white background */
+    --background: 0 0% 100%;
+    --foreground: 224 71% 4%;
+
+    /* Cards & Surfaces - Soft borders, subtle shadows */
+    --card: 0 0% 100%;
+    --card-foreground: 224 71% 4%;
+    --card-border: 220 13% 91%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 224 71% 4%;
+
+    /* Primary - Teal accent */
+    --primary: 172 49% 37%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary - Soft gray */
+    --secondary: 220 14% 96%;
+    --secondary-foreground: 224 71% 4%;
+
+    /* Muted - Very subtle */
+    --muted: 220 14% 96%;
+    --muted-foreground: 220 9% 46%;
+
+    /* Accent - Light teal tint */
+    --accent: 172 49% 96%;
+    --accent-foreground: 172 49% 30%;
+
+    /* States */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --info: 199 89% 48%;
+    --info-foreground: 0 0% 100%;
+
+    /* Borders & Inputs - Soft, visible but subtle */
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 172 49% 37%;
+
+    --radius: 0.75rem;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(172 49% 37%) 0%, hsl(172 49% 45%) 100%);
+    --gradient-success: linear-gradient(135deg, hsl(142 71% 45%) 0%, hsl(158 64% 52%) 100%);
+    --gradient-warning: linear-gradient(135deg, hsl(38 92% 50%) 0%, hsl(45 93% 47%) 100%);
+    --gradient-info: linear-gradient(135deg, hsl(199 89% 48%) 0%, hsl(210 88% 56%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(220 14% 99%) 100%);
+    --gradient-subtle: linear-gradient(135deg, hsl(172 30% 98%) 0%, hsl(220 14% 98%) 100%);
+
+    /* Sidebar - Clean with soft border */
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 224 71% 4%;
+    --sidebar-primary: 172 49% 37%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 172 49% 96%;
+    --sidebar-accent-foreground: 172 49% 30%;
+    --sidebar-border: 220 13% 93%;
+    --sidebar-ring: 172 49% 37%;
+
+    /* Chart Colors */
+    --chart-1: 172 49% 37%;
+    --chart-2: 199 89% 48%;
+    --chart-3: 142 71% 45%;
+    --chart-4: 38 92% 50%;
+    --chart-5: 0 84% 60%;
+  }
+
+  .dark {
+    /* Base */
+    --background: 224 71% 4%;
+    --foreground: 210 40% 98%;
+
+    /* Cards & Surfaces */
+    --card: 224 71% 6%;
+    --card-foreground: 210 40% 98%;
+    --card-border: 224 71% 12%;
+
+    --popover: 224 71% 6%;
+    --popover-foreground: 210 40% 98%;
+
+    /* Primary - Teal accent */
+    --primary: 172 49% 42%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary */
+    --secondary: 224 71% 10%;
+    --secondary-foreground: 210 40% 98%;
+
+    /* Muted */
+    --muted: 224 71% 10%;
+    --muted-foreground: 215 20% 55%;
+
+    /* Accent */
+    --accent: 172 30% 15%;
+    --accent-foreground: 172 49% 60%;
+
+    /* States */
+    --destructive: 0 62% 40%;
+    --destructive-foreground: 210 40% 98%;
+
+    --success: 142 71% 35%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 40%;
+    --warning-foreground: 0 0% 100%;
+
+    --info: 199 89% 40%;
+    --info-foreground: 0 0% 100%;
+
+    /* Borders & Inputs */
+    --border: 224 71% 14%;
+    --input: 224 71% 14%;
+    --ring: 172 49% 42%;
+
+    /* Gradients for dark mode */
+    --gradient-primary: linear-gradient(135deg, hsl(172 49% 35%) 0%, hsl(172 49% 42%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(224 71% 7%) 0%, hsl(224 71% 5%) 100%);
+    --gradient-subtle: linear-gradient(135deg, hsl(172 20% 10%) 0%, hsl(224 50% 8%) 100%);
+
+    /* Sidebar */
+    --sidebar-background: 224 71% 5%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 172 49% 42%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 172 30% 15%;
+    --sidebar-accent-foreground: 172 49% 60%;
+    --sidebar-border: 224 71% 12%;
+    --sidebar-ring: 172 49% 42%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  /* Wedges overrides for PLS Suite branding */
+  [data-theme="wedges-dark"] {
+    --wg-primary: 172 49% 37%;
+  }
+}
+
+/* Custom scrollbar - subtle */
+@layer utilities {
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: hsl(var(--muted-foreground) / 0.2) transparent;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background-color: hsl(var(--muted-foreground) / 0.2);
+    border-radius: 3px;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-thumb:hover {
+    background-color: hsl(var(--muted-foreground) / 0.3);
+  }
+
+  /* Soft dividers utility */
+  .divide-soft > * + * {
+    border-left: 1px solid hsl(var(--border) / 0.5);
+  }
+}

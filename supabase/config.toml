@@ -1,0 +1,43 @@
+project_id = "qcfwxsksajvdyaqvvddb"
+
+[functions.send-invite]
+verify_jwt = false
+
+[functions.create-demo-accounts]
+verify_jwt = false
+
+[functions.generate-employee-avatars]
+verify_jwt = false
+
+[functions.biometric-sync]
+verify_jwt = false
+
+[functions.send-notification]
+verify_jwt = false
+
+[functions.handle-email-action]
+verify_jwt = false
+
+[functions.approve-project-request]
+verify_jwt = false
+
+[functions.seed-pmo-data]
+verify_jwt = false
+
+[functions.create-employee-account]
+verify_jwt = false
+
+[functions.reset-employee-password]
+verify_jwt = false
+
+[functions.device-attendance-sync]
+verify_jwt = false
+
+[functions.register-biometric-user]
+verify_jwt = false
+
+[functions.test-ses]
+verify_jwt = false
+
+[functions.monthly-leave-quota-email]
+verify_jwt = false

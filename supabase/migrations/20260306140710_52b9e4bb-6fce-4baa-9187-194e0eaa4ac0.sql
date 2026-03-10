@@ -1,0 +1,1 @@
+ALTER TABLE public.pmo_pm_project_health_questions ADD COLUMN IF NOT EXISTS default_weight numeric NOT NULL DEFAULT 0;

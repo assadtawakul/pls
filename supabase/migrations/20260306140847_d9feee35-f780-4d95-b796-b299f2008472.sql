@@ -1,0 +1,7 @@
+-- Set individual weights for project health questions based on area weight / question count
+UPDATE pmo_pm_project_health_questions SET default_weight = 4.17 WHERE area_id = (SELECT id FROM pmo_pm_project_health_areas WHERE area_name = 'Project Schedule and Time Management' LIMIT 1);
+UPDATE pmo_pm_project_health_questions SET default_weight = 5.00 WHERE area_id = (SELECT id FROM pmo_pm_project_health_areas WHERE area_name = 'Resource Utilization' LIMIT 1);
+UPDATE pmo_pm_project_health_questions SET default_weight = 4.17 WHERE area_id = (SELECT id FROM pmo_pm_project_health_areas WHERE area_name = 'Project Health vs Roadmap Commitments' LIMIT 1);
+UPDATE pmo_pm_project_health_questions SET default_weight = 3.75 WHERE area_id = (SELECT id FROM pmo_pm_project_health_areas WHERE area_name = 'Client Reporting and Communication' LIMIT 1);
+UPDATE pmo_pm_project_health_questions SET default_weight = 3.33 WHERE area_id = (SELECT id FROM pmo_pm_project_health_areas WHERE area_name = 'PM Tool Utilization' LIMIT 1);
+UPDATE pmo_pm_project_health_questions SET default_weight = 2.00 WHERE area_id = (SELECT id FROM pmo_pm_project_health_areas WHERE area_name = 'Team Feedback and Communication' LIMIT 1);
